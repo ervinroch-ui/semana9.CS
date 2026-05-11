@@ -1,0 +1,15 @@
+C:\Semana9\Estudiantes\bin\Debug\net10.0\Estudiantes.exe
+C:\Semana9\Estudiantes\bin\Debug\net10.0\Estudiantes.deps.json
+C:\Semana9\Estudiantes\bin\Debug\net10.0\Estudiantes.runtimeconfig.json
+C:\Semana9\Estudiantes\bin\Debug\net10.0\Estudiantes.dll
+C:\Semana9\Estudiantes\bin\Debug\net10.0\Estudiantes.pdb
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.AssemblyInfoInputs.cache
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.AssemblyInfo.cs
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.csproj.CoreCompileInputs.cache
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.sourcelink.json
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.dll
+C:\Semana9\Estudiantes\obj\Debug\net10.0\refint\Estudiantes.dll
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.pdb
+C:\Semana9\Estudiantes\obj\Debug\net10.0\Estudiantes.genruntimeconfig.cache
+C:\Semana9\Estudiantes\obj\Debug\net10.0\ref\Estudiantes.dll
